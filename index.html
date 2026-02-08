@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1200">
+    <title>Code Studio | Creative Development & Design</title>
+    <meta name="description"
+        content="A modern coding studio specializing in innovative development and design solutions">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Cursor Follower -->
+    <div class="cursor-follower"></div>
+    <div class="cursor-dot"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">CodeStudio</span>
+                <span class="logo-bracket">/&gt;</span>
+            </div>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#team">Team</a>
+                <a href="#projects">Projects</a>
+                <a href="#cv">Resumes</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <span class="theme-icon">🌙</span>
+            </button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge">✨ Welcome to Our Studio</div>
+            <h1 class="hero-title">
+                Crafting Digital
+                <span class="gradient-text">Experiences</span>
+            </h1>
+            <p class="hero-subtitle">
+                Where innovative development meets stunning design. We transform ideas into interactive reality.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Who We Are</span>
+                <h2 class="section-title">About Our Studio</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead">
+                        We're a passionate duo combining technical excellence with creative vision to deliver
+                        exceptional digital solutions.
+                    </p>
+                    <p>
+                        Our studio specializes in creating beautiful, functional, and user-centric applications.
+                        We believe in the perfect synergy between clean code and stunning design, where every pixel
+                        and every line of code serves a purpose.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Client Satisfaction</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">2</div>
+                            <div class="stat-label">Team Members</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-features">
+                    <div class="feature-card">
+                        <div class="feature-icon">💻</div>
+                        <h3>Development</h3>
+                        <p>Clean, efficient, and scalable code built with modern technologies</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎨</div>
+                        <h3>Design</h3>
+                        <p>Beautiful interfaces that combine aesthetics with usability</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Performance</h3>
+                        <p>Optimized solutions that deliver speed and reliability</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team" id="team">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Meet The Team</span>
+                <h2 class="section-title">The Creative Minds</h2>
+            </div>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-image">
+                        <div class="image-placeholder">
+                            <span class="placeholder-icon">👨‍💻</span>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Your Name</h3>
+                        <p class="member-role">Lead Developer</p>
+                        <p class="member-bio">
+                            Passionate about turning complex problems into elegant solutions.
+                            Specializing in full-stack development and system architecture.
+                        </p>
+                        <div class="member-skills">
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">TypeScript</span>
+                        </div>
+                        <div class="member-social">
+                            <a href="#" class="social-link">LinkedIn</a>
+                            <a href="#" class="social-link">GitHub</a>
+                            <a href="#" class="social-link">Twitter</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-image">
+                        <div class="image-placeholder">
+                            <span class="placeholder-icon">👨‍🎨</span>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Friend's Name</h3>
+                        <p class="member-role">Creative Designer</p>
+                        <p class="member-bio">
+                            Crafting pixel-perfect designs that captivate and engage.
+                            Expert in UI/UX design and creating memorable brand experiences.
+                        </p>
+                        <div class="member-skills">
+                            <span class="skill-tag">Figma</span>
+                            <span class="skill-tag">UI/UX</span>
+                            <span class="skill-tag">Branding</span>
+                            <span class="skill-tag">Animation</span>
+                        </div>
+                        <div class="member-social">
+                            <a href="#" class="social-link">LinkedIn</a>
+                            <a href="#" class="social-link">Dribbble</a>
+                            <a href="#" class="social-link">Behance</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Work</span>
+                <h2 class="section-title">Featured Projects</h2>
+            </div>
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web">Web Apps</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+                <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-category="web" data-project="ecommerce">
+                    <div class="project-image">
+                        <div class="image-placeholder project-placeholder">
+                            <span class="placeholder-text">Project Screenshot</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">Web App</span>
+                            <span class="tag">React</span>
+                        </div>
+                        <h3 class="project-title">E-Commerce Platform</h3>
+                        <p class="project-description">
+                            A modern, responsive e-commerce solution with advanced filtering,
+                            real-time inventory, and seamless checkout experience.
+                        </p>
+                        <button class="project-link" onclick="openProjectModal('ecommerce')">View Details →</button>
+                    </div>
+                </div>
+                <div class="project-card" data-category="mobile design" data-project="fitness">
+                    <div class="project-image">
+                        <div class="image-placeholder project-placeholder">
+                            <span class="placeholder-text">Project Screenshot</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">Mobile</span>
+                            <span class="tag">Design</span>
+                        </div>
+                        <h3 class="project-title">Fitness Tracking App</h3>
+                        <p class="project-description">
+                            Intuitive mobile app design with gamification elements to help
+                            users achieve their fitness goals.
+                        </p>
+                        <button class="project-link" onclick="openProjectModal('fitness')">View Details →</button>
+                    </div>
+                </div>
+                <div class="project-card" data-category="web design" data-project="analytics">
+                    <div class="project-image">
+                        <div class="image-placeholder project-placeholder">
+                            <span class="placeholder-text">Project Screenshot</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">Dashboard</span>
+                            <span class="tag">Analytics</span>
+                        </div>
+                        <h3 class="project-title">Analytics Dashboard</h3>
+                        <p class="project-description">
+                            Comprehensive data visualization platform with real-time updates
+                            and customizable reporting features.
+                        </p>
+                        <button class="project-link" onclick="openProjectModal('analytics')">View Details →</button>
+                    </div>
+                </div>
+                <div class="project-card" data-category="fullstack web" data-project="projectmgmt">
+                    <div class="project-image">
+                        <div class="image-placeholder project-placeholder">
+                            <span class="placeholder-text">Project Screenshot</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">SaaS</span>
+                            <span class="tag">Full Stack</span>
+                        </div>
+                        <h3 class="project-title">Project Management Tool</h3>
+                        <p class="project-description">
+                            Collaborative workspace with task management, team communication,
+                            and progress tracking capabilities.
+                        </p>
+                        <button class="project-link" onclick="openProjectModal('projectmgmt')">View Details →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CV Section -->
+    <section class="cv" id="cv">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Experience & Skills</span>
+                <h2 class="section-title">Our Resumes</h2>
+            </div>
+            <div class="cv-grid">
+                <div class="cv-card">
+                    <div class="cv-header">
+                        <div class="cv-avatar">
+                            <span class="avatar-icon">👨‍💻</span>
+                        </div>
+                        <div class="cv-title-section">
+                            <h3>Developer Resume</h3>
+                            <p>Lead Developer</p>
+                        </div>
+                    </div>
+                    <div class="cv-content">
+                        <div class="cv-section">
+                            <h4>Technical Skills</h4>
+                            <div class="skills-list">
+                                <span>JavaScript/TypeScript</span>
+                                <span>React & Next.js</span>
+                                <span>Node.js & Express</span>
+                                <span>Python & Django</span>
+                                <span>PostgreSQL & MongoDB</span>
+                                <span>AWS & Docker</span>
+                            </div>
+                        </div>
+                        <div class="cv-section">
+                            <h4>Experience Highlights</h4>
+                            <ul class="experience-list">
+                                <li>5+ years of full-stack development</li>
+                                <li>Led development of 20+ web applications</li>
+                                <li>Expertise in scalable architecture</li>
+                                <li>Open source contributor</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <a href="#" class="download-cv">Download Full Resume →</a>
+                </div>
+                <div class="cv-card">
+                    <div class="cv-header">
+                        <div class="cv-avatar">
+                            <span class="avatar-icon">👨‍🎨</span>
+                        </div>
+                        <div class="cv-title-section">
+                            <h3>Designer Resume</h3>
+                            <p>Creative Designer</p>
+                        </div>
+                    </div>
+                    <div class="cv-content">
+                        <div class="cv-section">
+                            <h4>Design Skills</h4>
+                            <div class="skills-list">
+                                <span>UI/UX Design</span>
+                                <span>Figma & Sketch</span>
+                                <span>Adobe Creative Suite</span>
+                                <span>Prototyping</span>
+                                <span>Brand Identity</span>
+                                <span>Motion Design</span>
+                            </div>
+                        </div>
+                        <div class="cv-section">
+                            <h4>Experience Highlights</h4>
+                            <ul class="experience-list">
+                                <li>4+ years of professional design</li>
+                                <li>Created designs for 30+ clients</li>
+                                <li>Award-winning UI/UX projects</li>
+                                <li>Speaker at design conferences</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <a href="#" class="download-cv">Download Full Resume →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get in Touch</span>
+                <h2 class="section-title">Let's Work Together</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Ready to start your project?</h3>
+                    <p>
+                        We're always excited to take on new challenges and collaborate on innovative projects.
+                        Drop us a message and let's create something amazing together.
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <div class="contact-label">Email</div>
+                                <div class="contact-value">hello@codestudio.com</div>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">💼</span>
+                            <div>
+                                <div class="contact-label">Location</div>
+                                <div class="contact-value">Remote / Available Worldwide</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Project Type">
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Tell us about your project" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-bracket">&lt;</span>
+                        <span class="logo-text">CodeStudio</span>
+                        <span class="logo-bracket">/&gt;</span>
+                    </div>
+                    <p>Crafting digital experiences with passion and precision.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Navigation</h4>
+                        <a href="#about">About</a>
+                        <a href="#team">Team</a>
+                        <a href="#projects">Projects</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <a href="#">LinkedIn</a>
+                        <a href="#">GitHub</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CodeStudio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div class="modal" id="projectModal">
+        <div class="modal-overlay" onclick="closeProjectModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeProjectModal()">&times;</button>
+            <div id="modalBody">
+                <!-- Content will be injected by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
